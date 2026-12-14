@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Broadcast" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+        <item name="colorToolbarIcon">@color/teal_200</item>
+    </style>
+
+    <!-- 테마 스킨 3종. DayNight가 아니라 고정 배색이다 — 시스템 다크모드와 무관하게
+     사용자가 설정 > 테마에서 고른 무드를 그대로 유지한다(ThemedActivity가 setTheme으로 적용). -->
+
+    <!-- Theme.MaterialComponents.NoActionBar(Light 아님)는 다크 전용 베이스라 colorOnSurface 기본값이
+     밝은색이다. 네온은 그게 맞지만, 스튜디오/포근처럼 밝은 배경 스킨에 그대로 쓰면 android:textColorPrimary만
+     바꿔도 MaterialComponents 위젯들이 참조하는 colorOnSurface/colorOnBackground는 여전히 밝은 기본값에
+     머물러 글자가 배경과 거의 같은 색(사실상 안 보임)이 된다 — 그래서 Light 베이스로 바꾸고
+     colorOnSurface/colorOnBackground도 명시적으로 지정한다. -->
+
+    <style name="Theme.Broadcast.Neon" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/neon_primary</item>
+        <item name="colorPrimaryDark">@color/neon_background</item>
+        <item name="colorAccent">@color/neon_accent</item>
+        <item name="colorToolbarIcon">@color/neon_icon_accent</item>
+        <item name="colorSecondary">@color/neon_accent</item>
+        <item name="colorControlActivated">@color/neon_accent</item>
+        <item name="colorControlNormal">@color/neon_text_secondary</item>
+        <item name="colorSurface">@color/neon_surface</item>
+        <item name="colorOnSurface">@color/neon_text_primary</item>
+        <item name="colorOnBackground">@color/neon_text_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/neon_background</item>
+        <item name="android:textColorPrimary">@color/neon_text_primary</item>
+        <item name="android:textColorSecondary">@color/neon_text_secondary</item>
+    </style>
+
+    <style name="Theme.Broadcast.Studio" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/studio_primary</item>
+        <item name="colorPrimaryDark">@color/studio_primary</item>
+        <item name="colorAccent">@color/studio_accent</item>
+        <item name="colorToolbarIcon">@color/studio_accent</item>
+        <item name="colorSecondary">@color/studio_accent</item>
+        <item name="colorControlActivated">@color/studio_accent</item>
+        <item name="colorControlNormal">@color/studio_text_secondary</item>
+        <item name="colorSurface">@color/studio_surface</item>
+        <item name="colorOnSurface">@color/studio_text_primary</item>
+        <item name="colorOnBackground">@color/studio_text_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/studio_background</item>
+        <item name="android:textColorPrimary">@color/studio_text_primary</item>
+        <item name="android:textColorSecondary">@color/studio_text_secondary</item>
+    </style>
+
+    <style name="Theme.Broadcast.Warm" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/warm_primary</item>
+        <item name="colorPrimaryDark">@color/warm_primary</item>
+        <item name="colorAccent">@color/warm_accent</item>
+        <item name="colorToolbarIcon">@color/warm_icon_accent</item>
+        <item name="colorSecondary">@color/warm_accent</item>
+        <item name="colorControlActivated">@color/warm_accent</item>
+        <item name="colorControlNormal">@color/warm_text_secondary</item>
+        <item name="colorSurface">@color/warm_surface</item>
+        <item name="colorOnSurface">@color/warm_text_primary</item>
+        <item name="colorOnBackground">@color/warm_text_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/warm_background</item>
+        <item name="android:textColorPrimary">@color/warm_text_primary</item>
+        <item name="android:textColorSecondary">@color/warm_text_secondary</item>
+    </style>
+
+    <style name="MenuRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:paddingVertical">18dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+</resources>

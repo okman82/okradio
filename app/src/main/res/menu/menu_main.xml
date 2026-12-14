@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- 종료 타이머 상태를 목록 화면에서도 바로 보고 조작할 수 있게 한다.
+     노년층 등 상태표시줄/알림창 확인이 어려운 사용자를 위한 진입점(직관적인 위치에 상시 노출). -->
+    <item
+        android:id="@+id/action_sleep_timer"
+        android:icon="@drawable/ic_timer_outline"
+        android:title="종료 타이머"
+        app:showAsAction="always" />
+
+    <!-- 알람/설정/카카오톡 공유/약관을 모아둔 메뉴 화면 진입점 -->
+    <item
+        android:id="@+id/action_menu"
+        android:icon="@drawable/ic_menu"
+        android:title="메뉴"
+        app:showAsAction="always" />
+
+</menu>

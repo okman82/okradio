@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="뒤로가기"
+            android:src="@drawable/ic_back"
+            android:tint="?android:attr/textColorPrimary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="메뉴"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/alarmRow"
+        style="@style/MenuRow"
+        android:text="알람" />
+
+    <TextView
+        android:id="@+id/settingsRow"
+        style="@style/MenuRow"
+        android:text="설정" />
+
+    <TextView
+        android:id="@+id/kakaoShareRow"
+        style="@style/MenuRow"
+        android:text="카카오톡으로 공유" />
+
+    <TextView
+        android:id="@+id/termsRow"
+        style="@style/MenuRow"
+        android:text="이용약관" />
+
+    <TextView
+        android:id="@+id/privacyRow"
+        style="@style/MenuRow"
+        android:text="개인정보처리방침" />
+
+</LinearLayout>

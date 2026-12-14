@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <!-- 종료 타이머 아이콘이 작동 중일 때 쓰는 색. 세 테마 스킨의 colorPrimary와 전부 겹치지 않는
+     뚜렷한 색이라 어떤 스킨에서도 툴바 배경에 묻히지 않는다. -->
+    <color name="timer_active">#FFC107</color>
+
+    <!-- 테마 스킨: 네온 (다크·강렬, 스포티파이/애플뮤직류).
+     원래 쓰던 밝은 주황(#FF6B4A)은 흰 글자와 명암비가 2.9:1로 너무 낮아서 툴바/미니플레이어
+     글자가 잘 안 보였다 — 채도는 유지하되 더 짙은 톤으로 낮춰 흰 글자와의 명암비를 확보했다. -->
+    <color name="neon_primary">#C2185B</color>
+    <color name="neon_accent">#D6336C</color>
+    <!-- 툴바 라디오 아이콘 전용. colorAccent(#D6336C)는 colorPrimary(#C2185B)와 색상이 너무
+     비슷해 아이콘이 묻혀서, 네온 사인 특유의 핑크+시안 조합을 살려 뚜렷한 시안으로 뺐다. -->
+    <color name="neon_icon_accent">#4DD9E8</color>
+    <color name="neon_background">#14111C</color>
+    <color name="neon_surface">#1E1B29</color>
+    <color name="neon_text_primary">#F5F1FA</color>
+    <color name="neon_text_secondary">#9A93B0</color>
+
+    <!-- 테마 스킨: 스튜디오 (차분·절제, 프리미엄 라이프스타일류) -->
+    <color name="studio_primary">#4B5142</color>
+    <color name="studio_accent">#B8862B</color>
+    <color name="studio_background">#EFF1EA</color>
+    <color name="studio_surface">#E7E4D8</color>
+    <color name="studio_text_primary">#232A20</color>
+    <color name="studio_text_secondary">#6B6F5F</color>
+
+    <!-- 테마 스킨: 포근 (밝고 대비 높은 친근함, 접근성 우선) -->
+    <color name="warm_primary">#1D7A8C</color>
+    <color name="warm_accent">#1D7A8C</color>
+    <!-- 툴바 라디오 아이콘 전용. colorAccent가 colorPrimary와 완전히 같은 색이라 그대로 쓰면
+     아이콘이 안 보여서, 티얼과 보색 관계인 따뜻한 코랄톤을 별도로 뺐다. -->
+    <color name="warm_icon_accent">#F2A65C</color>
+    <color name="warm_background">#FBFAF6</color>
+    <color name="warm_surface">#F2F0E9</color>
+    <color name="warm_text_primary">#16181A</color>
+    <color name="warm_text_secondary">#4A4C4D</color>
+</resources>
